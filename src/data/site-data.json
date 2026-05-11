@@ -1,0 +1,58 @@
+{
+  "business": {
+    "name": "Clínica dental Makeda Elche",
+    "tagline": "Tu sonrisa, nuestra pasión. Odontología de vanguardia.",
+    "description": "En Clínica Dental Makeda Elche combinamos tecnología avanzada y un trato cercano para cuidar de tu salud bucodental. Nuestro equipo de especialistas se dedica a ofrecerte soluciones personalizadas para que luzcas tu mejor sonrisa.",
+    "phone": "",
+    "address": "Carrer Vicente Blasco Ibáñez, 31, 03201 Elx, Alicante, España",
+    "email": "info@makedaelche.es",
+    "rating": null,
+    "reviewCount": null,
+    "hours": ["Monday: 10:00 AM – 2:00 PM, 4:00 – 8:00 PM","Tuesday: 10:00 AM – 2:00 PM, 4:00 – 8:00 PM","Wednesday: 10:00 AM – 2:00 PM, 4:00 – 8:00 PM","Thursday: 10:00 AM – 2:00 PM, 4:00 – 8:00 PM","Friday: 9:00 AM – 3:00 PM","Saturday: 10:00 AM – 2:00 PM","Sunday: Closed"]
+  },
+  "theme": {
+    "primary": "#4DB6AC",
+    "secondary": "#263238",
+    "accent": "#81C784",
+    "mode": "dark"
+  },
+  "hero": {
+    "headline": "Cuidamos tu sonrisa, transformamos tu vida.",
+    "subheadline": "Descubre una odontología moderna y cercana en Elche, con tratamientos personalizados para toda la familia y la última tecnología.",
+    "cta1": { "text": "Pedir Cita Ahora", "href": "#contact" },
+    "cta2": { "text": "Ver Tratamientos", "href": "#services" },
+    "imageUrl": "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1200&q=80"
+  },
+  "services": [
+    { "icon": "🦷", "title": "Ortodoncia Invisible", "description": "Consigue la sonrisa perfectamente alineada que siempre has deseado con nuestros tratamientos de ortodoncia discreta y eficaz." },
+    { "icon": "🔩", "title": "Implantes Dentales", "description": "Recupera la funcionalidad y estética de tu boca con implantes de alta calidad. Una solución fija y duradera para reemplazar dientes perdidos." },
+    { "icon": "✨", "title": "Blanqueamiento Dental", "description": "Luce una sonrisa más blanca y brillante en una sola sesión. Nuestro tratamiento profesional elimina manchas y devuelve la luminosidad a tus dientes." },
+    { "icon": "👩‍⚕️", "title": "Odontología General", "description": "Cuidamos de tu salud bucal diaria con revisiones, limpiezas y empastes. La prevención es la base de una sonrisa sana para toda la vida." }
+  ],
+  "about": {
+    "title": "Una clínica de confianza en el corazón de Elche",
+    "text": "En Clínica Dental Makeda, creemos que la excelencia se basa en la confianza, la tecnología y un profundo cuidado por el paciente. Nacimos con la misión de ofrecer a la comunidad de Elche un espacio donde la salud bucodental se trata con la máxima profesionalidad y un trato humano y cercano.\n\nNuestro equipo está en constante formación para aplicar las técnicas más avanzadas y los materiales de mayor calidad en cada tratamiento. Nos enorgullece crear planes de tratamiento totalmente personalizados, escuchando tus necesidades para superar tus expectativas y garantizar tu bienestar.\n\nCreamos un ambiente relajado y seguro para que tu visita al dentista sea una experiencia positiva. Ven a conocernos y descubre por qué tantas familias ilicitanas confían en nosotros para cuidar de su sonrisa.",
+    "imageUrl": "https://images.unsplash.com/photo-1504813184591-01572f98c85f?w=1200&q=80"
+  },
+  "gallery": [
+    { "url": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=1200&q=80", "alt": "Equipamiento dental de última generación en nuestra clínica" },
+    { "url": "https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=1200&q=80", "alt": "Trato cercano y profesional de nuestro equipo de dentistas" },
+    { "url": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80", "alt": "Sala de espera moderna y confortable para nuestros pacientes" },
+    { "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80", "alt": "Ubicación céntrica de la Clínica Dental Makeda en Elche" }
+  ],
+  "testimonials": [
+    { "name": "Laura García", "stars": 5, "text": "El trato es inmejorable y los resultados espectaculares. ¡Por fin he perdido el miedo al dentista! Muy profesionales." },
+    { "name": "Javier Martínez", "stars": 5, "text": "Me pusieron un implante y todo el proceso fue perfecto. Explican cada paso con paciencia. 100% recomendables." },
+    { "name": "Carlos Ruiz", "stars": 4, "text": "Buen servicio y muy atentos. A veces hay que esperar un poco, pero la calidad del trabajo merece la pena." }
+  ],
+  "contact": {
+    "title": "Tu nueva sonrisa comienza aquí. ¡Contacta hoy!",
+    "subtitle": "Pide tu primera cita de valoración. Rellena el formulario o visítanos en Elche, estaremos encantados de atenderte.",
+    "whatsappNumber": "",
+    "showMap": true,
+    "mapQuery": "Clínica dental Makeda Elche Carrer Vicente Blasco Ibáñez, 31, 03201 Elx, Alicante, España"
+  },
+  "footer": {
+    "copyright": "© 2026 Clínica dental Makeda Elche"
+  }
+}
